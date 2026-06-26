@@ -1,0 +1,7 @@
+{
+  "loader": "dynamictrees:branch",
+  "textures": {
+    "bark": "totemic:block/cedar_log",
+    "rings": "totemic:block/cedar_log_top"
+  }
+}
